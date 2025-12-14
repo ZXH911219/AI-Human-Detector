@@ -1,4 +1,4 @@
-# 🔍 AI 內容偵測器 (AI Content Detector)
+﻿# 🔍 AI 內容偵測器 (AI Content Detector)
 
 一個基於深度學習的 AI 生成內容自動偵測應用程式。使用 Hugging Face 預訓練模型和 Streamlit 框架，提供簡潔易用的網頁介面。
 
